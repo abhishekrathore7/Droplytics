@@ -87,10 +87,15 @@ export default function DashboardPage() {
                     </defs>
                     <CartesianGrid strokeDasharray="3 3" stroke="#f0f0f0" />
                     <XAxis dataKey={config.xKey} tick={{ fontSize: 10 }} interval="preserveStartEnd" />
-                    <YAxis tick={{ fontSize: 10 }} tickFormatter={(v: number) => {
-                      if (v >= 1000) return `${(v / 1000).toFixed(1)}k`;
-                      return String(v);
-                    }} />
+                    <YAxis
+                      tick={{ fontSize: 11 }}
+                      tickFormatter={(v: number): string => {
+                        if (v >= 1000) {
+                          return `${(v / 1000).toFixed(1)}k`;
+                        }
+                        return String(v);
+                      }}
+                    />
                     <Tooltip formatter={(v: number) => v.toLocaleString()} />
                     <Area
                       type="monotone"
@@ -111,10 +116,15 @@ export default function DashboardPage() {
                       textAnchor={config.data.length > 6 ? 'end' : 'middle'}
                       interval={0}
                     />
-                      <YAxis tick={{ fontSize: 10 }} tickFormatter={(v: number) => {
-                        if (v >= 1000) return `${(v / 1000).toFixed(1)}k`;
-                        return String(v);
-                      }} />
+                      <YAxis
+                        tick={{ fontSize: 11 }}
+                        tickFormatter={(v: number): string => {
+                          if (v >= 1000) {
+                            return `${(v / 1000).toFixed(1)}k`;
+                          }
+                          return String(v);
+                        }}
+                      />
                     <Tooltip formatter={(v: number) => v.toLocaleString()} />
                     <Bar dataKey={config.yKey} radius={[3, 3, 0, 0]}>
                       {config.data.map((_: unknown, i: number) => (
