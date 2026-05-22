@@ -89,12 +89,7 @@ export default function DashboardPage() {
                     <XAxis dataKey={config.xKey} tick={{ fontSize: 10 }} interval="preserveStartEnd" />
                     <YAxis
                       tick={{ fontSize: 11 }}
-                      tickFormatter={(v: number): string => {
-                        if (v >= 1000) {
-                          return `${(v / 1000).toFixed(1)}k`;
-                        }
-                        return String(v);
-                      }}
+                      tickFormatter={(v: number) => v >= 1000 ? `${(v/1000).toFixed(0)}K` : String(v)}
                     />
                     <Tooltip formatter={(v: number) => v.toLocaleString()} />
                     <Area
@@ -118,12 +113,7 @@ export default function DashboardPage() {
                     />
                       <YAxis
                         tick={{ fontSize: 11 }}
-                        tickFormatter={(v: number): string => {
-                          if (v >= 1000) {
-                            return `${(v / 1000).toFixed(1)}k`;
-                          }
-                          return String(v);
-                        }}
+                        tickFormatter={(v: number) => v >= 1000 ? `${(v/1000).toFixed(0)}K` : String(v)}
                       />
                     <Tooltip formatter={(v: number) => v.toLocaleString()} />
                     <Bar dataKey={config.yKey} radius={[3, 3, 0, 0]}>

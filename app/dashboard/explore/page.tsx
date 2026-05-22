@@ -59,7 +59,7 @@ function ChartCard({ config }: { config: ReturnType<typeof buildChartConfigs>[0]
             </defs>
             <CartesianGrid strokeDasharray="3 3" stroke="#f0f0f0" />
             <XAxis dataKey={config.xKey} tick={{ fontSize: 11 }} interval="preserveStartEnd" />
-            <YAxis tick={{ fontSize: 11 }} tickFormatter={(v: number) => v >= 1000 ? `${(v/1000).toFixed(0)}K` : v} />
+            <YAxis tick={{ fontSize: 11 }} tickFormatter={(v: number) => v >= 1000 ? `${(v/1000).toFixed(0)}K` : String(v)} />
             <Tooltip formatter={(v: number) => v.toLocaleString()} />
             <Area
               type="monotone"
@@ -89,7 +89,7 @@ function ChartCard({ config }: { config: ReturnType<typeof buildChartConfigs>[0]
               textAnchor={config.data.length > 6 ? 'end' : 'middle'}
               interval={0}
             />
-            <YAxis tick={{ fontSize: 11 }} tickFormatter={(v: number) => v >= 1000 ? `${(v/1000).toFixed(0)}K` : v} />
+            <YAxis tick={{ fontSize: 11 }} tickFormatter={(v: number) => v >= 1000 ? `${(v/1000).toFixed(0)}K` : String(v)}/>
             <Tooltip formatter={(v: number) => v.toLocaleString()} />
             <Bar dataKey={config.yKey} radius={[4, 4, 0, 0]}>
               {config.data.map((_: unknown, i: number) => (
