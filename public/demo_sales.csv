@@ -1,0 +1,31 @@
+Month,Category,Revenue,Units,Region,Customer_Segment,Discount_Pct,Profit
+Jan,Electronics,42500,320,North,Enterprise,5,18200
+Jan,Apparel,18200,890,South,SMB,10,6400
+Jan,Electronics,38100,290,East,Enterprise,0,17200
+Feb,Electronics,35000,260,North,Enterprise,8,13800
+Feb,Apparel,21000,1020,West,Consumer,12,7200
+Feb,Home & Garden,15400,430,South,SMB,5,5100
+Mar,Electronics,51200,390,North,Enterprise,3,23100
+Mar,Apparel,19800,960,East,Consumer,10,7000
+Mar,Electronics,44300,340,West,Enterprise,0,20100
+Apr,Home & Garden,22100,610,North,SMB,6,7800
+Apr,Electronics,48700,370,South,Enterprise,4,21500
+Apr,Apparel,23500,1140,East,Consumer,8,8800
+May,Electronics,55000,420,West,Enterprise,2,25200
+May,Home & Garden,19300,540,North,Consumer,7,6700
+May,Apparel,25100,1220,South,SMB,11,9200
+Jun,Electronics,61200,470,East,Enterprise,1,28400
+Jun,Apparel,27800,1350,West,Consumer,9,10400
+Jun,Home & Garden,18700,520,North,SMB,5,6500
+Jul,Electronics,58400,445,South,Enterprise,3,26800
+Jul,Apparel,26300,1280,East,Consumer,10,9800
+Aug,Electronics,63100,480,North,Enterprise,0,29200
+Aug,Home & Garden,21500,600,West,SMB,6,7600
+Sep,Electronics,67800,520,South,Enterprise,2,31400
+Sep,Apparel,29400,1430,East,Consumer,8,11100
+Oct,Electronics,71200,545,North,Enterprise,1,33100
+Oct,Home & Garden,24800,690,West,Consumer,5,8800
+Nov,Electronics,82400,630,South,Enterprise,0,38600
+Nov,Apparel,35600,1730,East,SMB,7,13600
+Dec,Electronics,95100,728,North,Enterprise,0,44800
+Dec,Apparel,41200,2000,West,Consumer,5,16000
