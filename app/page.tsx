@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { BarChart3, Zap, Brain, MessageSquare, Download, Shield, ArrowRight, CheckCircle } from 'lucide-react';
 import { DashboardPreview } from '@/components/DashboardPreview';
+import { Analytics } from "@vercel/analytics/next"
 
 export default function LandingPage() {
   return (
@@ -144,6 +145,8 @@ export default function LandingPage() {
           <p className="text-sm text-gray-400">© {new Date().getFullYear()} Droplytics. All rights reserved.</p>
         </div>
       </footer>
+
+      <Analytics />
     </div>
   );
 }
